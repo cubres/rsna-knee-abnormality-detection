@@ -30,3 +30,7 @@ Full inference runs on Kaggle with the competition data and the model datasets l
 ## Credits
 
 The starting blend is [Heliosli's public notebook](https://www.kaggle.com/code/heliosli/this-is-new-version-0-9576-in-one-click?scriptVersionId=358332966), with weights published by [nartaa](https://www.kaggle.com/datasets/nartaa/rsna-knee-publication-swa-weights-20261007/versions/1). An earlier 0.949 line builds on [nartaa's notebook](https://www.kaggle.com/code/nartaa/rsna-knee-0949-anatomical-mirror?scriptVersionId=356175397). Competition data is not included.
+
+## Licence
+
+Our own code is under the [MIT licence](LICENSE). Folders with their own licence or notice file keep those terms, and so do data, models and code by others.
